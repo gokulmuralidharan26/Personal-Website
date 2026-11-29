@@ -1,6 +1,29 @@
 # Gokul Muralidharan: consulting site
 
-A single landing page plus a `/contact` page. Built with Next.js (App Router), TypeScript, and Tailwind CSS. Every page is static, so it is fast and free to host on Vercel.
+The website for my solo AI consulting practice. It has one job: get a business owner or executive to book a free intro call. It explains, in plain language, what I do (AI audits, custom agents and automations, ongoing support), how working together goes, one real project (the Florida Blue Key chatbot), who I am, and answers common questions. It does not list prices, clients, testimonials, or metrics that aren't real.
+
+A single landing page plus a `/contact` page. Built with Next.js (App Router), TypeScript, and Tailwind CSS. Every page is static, so it is fast and free to host on Vercel. Light and dark mode, with a toggle in the header.
+
+## Status
+
+**Done:** all eight landing page sections, the contact page and form, the animated hero demo, light and dark themes, meta tags, social image, favicon, sitemap, and robots.txt. Checked on phone, tablet, and desktop. Lighthouse scores 99 to 100 on performance and 100 on accessibility, best practices, and SEO.
+
+**Left to do before it goes live:**
+
+- [ ] Add a booking link (`links.bookingUrl` in `content/site.ts`).
+- [ ] Get a Web3Forms key and add it as `NEXT_PUBLIC_WEB3FORMS_KEY`, then send one test message.
+- [ ] Add a photo (`about.photo`).
+- [ ] Deploy on Vercel and set `NEXT_PUBLIC_SITE_URL`. Optionally connect a custom domain.
+- [ ] Confirm with the Claude Corps program that showing the Claude mark is fine (or set `credential.show` to `false`).
+- [ ] Read the FAQ and About copy and fix any promise that isn't true for you.
+
+**Optional later:** a "Selected work" section with more projects (marketing agent, Tably, AI Visibility Scanner), a privacy page, and simple analytics.
+
+### Branches
+
+- `main`: this site. Vercel should deploy from here.
+- `old`: the previous portfolio site, kept for reference.
+- `consulting-site`: an early draft of this site. Safe to delete.
 
 ## Run it locally
 
