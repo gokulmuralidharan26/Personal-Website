@@ -6,15 +6,13 @@ A single landing page plus a `/contact` page. Built with Next.js (App Router), T
 
 ## Status
 
-**Done:** all eight landing page sections, the contact page and form, the animated hero demo, light and dark themes, meta tags, social image, favicon, sitemap, and robots.txt. Checked on phone, tablet, and desktop. Lighthouse scores 99 to 100 on performance and 100 on accessibility, best practices, and SEO.
+**Done:** your photo, the Claude Corps credential with the Claude mark (confirmed allowed), all eight landing page sections, the contact page and form, the animated hero demo, light and dark themes, meta tags, social image, favicon, sitemap, and robots.txt. Checked on phone, tablet, and desktop. Lighthouse scores 99 to 100 on performance and 100 on accessibility, best practices, and SEO.
 
 **Left to do before it goes live:**
 
 - [ ] Add a booking link (`links.bookingUrl` in `content/site.ts`).
 - [ ] Get a Web3Forms key and add it as `NEXT_PUBLIC_WEB3FORMS_KEY`, then send one test message.
-- [ ] Add a photo (`about.photo`).
 - [ ] Deploy on Vercel and set `NEXT_PUBLIC_SITE_URL`. Optionally connect a custom domain.
-- [ ] Confirm with the Claude Corps program that showing the Claude mark is fine (or set `credential.show` to `false`).
 - [ ] Read the FAQ and About copy and fix any promise that isn't true for you.
 
 **Optional later:** a "Selected work" section with more projects (marketing agent, Tably, AI Visibility Scanner), a privacy page, and simple analytics.
@@ -51,11 +49,11 @@ npm run start
 
 ## Before you launch
 
-Three things are still placeholders:
+Two things are still placeholders:
 
 1. **Booking link.** Open `content/site.ts` and set `links.bookingUrl` to your Calendly or Cal.com link. Until you do, every "Book a call" button goes to the `/contact` page.
 2. **Contact form key.** See "Contact form" below. Until you add a key, the form opens the visitor's email app with their message filled in.
-3. **Photo.** Put a portrait in `public/` (for example `public/gokul.jpg`, ideally 4:5 and at least 800px wide), then set `about.photo` to `"/gokul.jpg"` in `content/site.ts`.
+3. **Photo.** Done: `public/gokul.jpg`. To swap it, replace that file with another 4:5 portrait (800x1000 works well).
 
 Also read through the FAQ answers and the About section. I drafted them, and they make promises on your behalf (timelines, NDAs, how you handle data, reply times). Change anything that isn't true for you.
 

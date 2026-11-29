@@ -259,7 +259,7 @@ export const about = {
    * Put a photo in /public (for example /public/gokul.jpg) and set this to
    * "/gokul.jpg". While it is empty, the site shows a placeholder.
    */
-  photo: "",
+  photo: "/gokul.jpg",
   photoAlt: "Portrait of Gokul Muralidharan",
   paragraphs: [
     "I'm an AI consultant based in New York City. I help business owners hand their repetitive work to software, so they and their teams can spend time on the work that matters.",
