@@ -28,9 +28,11 @@ export const links = {
 };
 
 export const seo = {
-  title: "Gokul Muralidharan | AI consulting for business owners",
+  title: "Gokul Muralidharan | AI Consultant in New York City",
   description:
-    "I build AI agents and automations that take repetitive admin work off your team's plate. Solo AI consultant in New York City. Book a free intro call.",
+    "AI consulting and implementation for small businesses. I'm an AI consultant in New York City who builds and runs AI agents and automations that take repetitive work off your team's plate. Book a free intro call.",
+  /** What search engines are told you offer (structured data only, not shown on the page). */
+  services: ["AI consulting", "AI implementation", "AI automation", "AI agents", "AI chatbots"],
   /** The line shown on the social sharing image. */
   ogHeadline: "Less busywork. More time for the work that grows your business.",
 };
@@ -48,7 +50,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: "AI consulting for founders, CEOs, and small business owners",
+  eyebrow: "I build and run AI for founders and small businesses",
   /** Wrap a phrase in *asterisks* to set it in italics, in a softer tone. */
   headline: "Less busywork. More time for the work that *grows your business.*",
   sub: "I build AI agents and automations that take the repetitive admin off your team's plate. You get the hours back.",
@@ -262,7 +264,7 @@ export const about = {
   photo: "/gokul.jpg",
   photoAlt: "Portrait of Gokul Muralidharan",
   paragraphs: [
-    "I'm an AI consultant based in New York City. I help business owners hand their repetitive work to software, so they and their teams can spend time on the work that matters.",
+    "I'm an AI consultant based in New York City, and I don't stop at advice. I build the tools that take repetitive work off your plate, so you and your team can spend time on the work that matters.",
     "I have a computer science degree from the University of Florida and a background in product and engineering. At GE Vernova I worked on automated executive reporting. At Fidelity National Information Services I built dashboards and reports for banking teams. I'm also a Claude Corps fellow, a program from Anthropic and CodePath, where I help a nonprofit put AI to work in its daily operations.",
     "I work directly with every client. When you book a call, you talk to me. When something gets built, I build it.",
   ],
@@ -329,5 +331,5 @@ export const contact = {
 };
 
 export const footer = {
-  line: "AI consulting for business owners. New York City.",
+  line: "AI consultant in New York City. I build and run AI for small businesses.",
 };

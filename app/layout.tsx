@@ -61,6 +61,7 @@ const jsonLd = {
   description: seo.description,
   url: siteUrl,
   email: links.email,
+  serviceType: seo.services,
   areaServed: "US",
   address: {
     "@type": "PostalAddress",
